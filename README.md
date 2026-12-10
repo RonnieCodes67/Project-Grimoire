@@ -10,6 +10,16 @@ Project Grimoire is a personal software engineering project aimed at building a 
 
 The goal is to create a centralized, intuitive experience that bridges physical card collecting and digital collection management.
 
+## UI/UX Design
+
+Project Grimoire's interface is designed and prototyped in Figma.
+
+[View Interactive Figma Prototype](https://www.figma.com/proto/hgRUrWLSTEfzUXnUDrOGjZ/Project-Grimoire?node-id=0-1&t=A0fVlTLunt9Gt3rL-1)
+
+The prototype demonstrates the planned application interface,
+navigation, collection management, deck building, card scanning,
+social features, and trading workflows.
+
 ## Features
 
 ### Initial prototype
