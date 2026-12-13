@@ -2,14 +2,17 @@ import webbrowser
 from Services.scryfall_service import (
     get_card_data, 
     search_card, 
-    get_card_image
+    get_card_image,
+    get_card_printings,
+    get_card_price
     )
 
-card_name = input("Enter the card name: ")
+# card_name = input("Enter the card name: ")
 
-card = get_card_data(card_name)
-card_list = search_card(card_name)
-card_image = get_card_image(card_name)
+# card = get_card_data(card_name)
+# card_list = search_card(card_name)
+# card_image = get_card_image(card_name)
+# card_printings = get_card_printings(card_name)
 
 # if card is not None:
 #     print(f"Card Name: {card['name']}")
@@ -22,5 +25,28 @@ card_image = get_card_image(card_name)
 #     for name in card_list:
 #         print(f"- {name}")
 
-if card_image is not None:
-    webbrowser.open(card_image)
+# if card_image is not None:
+#     webbrowser.open(card_image)
+
+
+# if card_printings is not None:
+#     for printing in card_printings:
+#         print(f"Set Name: {printing['set_name']}, Set: {printing['set']}, Collector Number: {printing['collector_number']}")
+
+# card_price = get_card_price("fra", "415", "foil") # finish can be "nonfoil", "foil", or "etched"
+# if card_price is not None:
+#     print(f"Price: ${card_price}")
+
+cards = [
+    ("Sol Ring", "cmm", "396", "nonfoil"),
+    ("Counterspell", "mh2", "267", "foil"),
+    ("Counterspell", "mh2", "267", "etched"),
+    ("The Theorist, Jace Beleren", "fra", "415", "foil"),
+    ("Lightning Bolt", "lea", "161", "nonfoil"),
+    ("Lightning Bolt", "lea", "161", "foil")
+]
+
+for name, set_code, collector_number, finish in cards:
+    price = get_card_price(set_code, collector_number, finish)
+    print(f"{name} ({finish}): ${price}" if price is not None
+          else f"{name} ({finish}): Price unavailable")
