@@ -10,11 +10,16 @@ def test_get_card_data():
 
     card_name = "Sol Ring"
     card = get_card_data(card_name)
+    assert card['name'] == card_name
     assert card is not None, f"Card '{card_name}' should exist."
     assert 'name' in card, "Card data should contain 'name'."
     assert 'set_name' in card, "Card data should contain 'set_name'."
     assert 'price_usd' in card, "Card data should contain 'price_usd'."
     assert 'legality_commander' in card, "Card data should contain 'legality_commander'."
+    assert 'rarity' in card, "Card data should contain 'rarity'."
+    assert 'set' in card, "Card data should contain 'set'."
+    assert 'collector_number' in card, "Card data should contain 'collector_number'."
+    assert 'id' in card, "Card data should contain 'id'."
 
 def test_search_card():
 

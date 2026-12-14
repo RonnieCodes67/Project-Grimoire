@@ -22,7 +22,11 @@ def get_card_data(card_name):
             "name": card['name'],
             "set_name": card['set_name'],
             "price_usd": card['prices']['usd'],
-            "legality_commander": card['legalities']['commander'] #might not need
+            "legality_commander": card['legalities']['commander'], #might not need
+            "rarity": card['rarity'],
+            "set": card['set'],
+            "collector_number": card['collector_number'],
+            "id": card['id'],          
         }
     
     elif response.status_code == 404:

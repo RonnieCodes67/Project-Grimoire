@@ -7,6 +7,15 @@ from Services.scryfall_service import (
     get_card_price
     )
 
+from Services.scryfall_service import get_card_data
+from Services.collection_service import add_to_collection, get_collection
+
+card = get_card_data("Sol Ring")
+
+if card is not None:
+    add_to_collection(card, "nonfoil", 1)
+    print(get_collection())
+
 # card_name = input("Enter the card name: ")
 
 # card = get_card_data(card_name)
@@ -37,16 +46,16 @@ from Services.scryfall_service import (
 # if card_price is not None:
 #     print(f"Price: ${card_price}")
 
-cards = [
-    ("Sol Ring", "cmm", "396", "nonfoil"),
-    ("Counterspell", "mh2", "267", "foil"),
-    ("Counterspell", "mh2", "267", "etched"),
-    ("The Theorist, Jace Beleren", "fra", "415", "foil"),
-    ("Lightning Bolt", "lea", "161", "nonfoil"),
-    ("Lightning Bolt", "lea", "161", "foil")
-]
+# cards = [
+#     ("Sol Ring", "cmm", "396", "nonfoil"),
+#     ("Counterspell", "mh2", "267", "foil"),
+#     ("Counterspell", "mh2", "267", "etched"),
+#     ("The Theorist, Jace Beleren", "fra", "415", "foil"),
+#     ("Lightning Bolt", "lea", "161", "nonfoil"),
+#     ("Lightning Bolt", "lea", "161", "foil")
+# ]
 
-for name, set_code, collector_number, finish in cards:
-    price = get_card_price(set_code, collector_number, finish)
-    print(f"{name} ({finish}): ${price}" if price is not None
-          else f"{name} ({finish}): Price unavailable")
+# for name, set_code, collector_number, finish in cards:
+#     price = get_card_price(set_code, collector_number, finish)
+#     print(f"{name} ({finish}): ${price}" if price is not None
+#           else f"{name} ({finish}): Price unavailable")
