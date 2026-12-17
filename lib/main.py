@@ -7,14 +7,57 @@ from Services.scryfall_service import (
     get_card_price
     )
 
-from Services.scryfall_service import get_card_data
-from Services.collection_service import add_to_collection, get_collection
+# from Services import grimoire_service as grimoire
 
-card = get_card_data("Sol Ring")
+# updated_grimoire = grimoire.update_grimoire(
+#     "af58487a-f2ce-4b67-b519-8c5330109235",
+#     {
+#         "name": "Commander Grimoire",
+#         "description": "My favorite Commander cards",
+#         "cover_image": "Design/Assets/Black Grimoire.png",
+#         "is_favorite": True
+#     }
+# )
 
-if card is not None:
-    add_to_collection(card, "nonfoil", 1)
-    print(get_collection())
+# from Services import grimoire_service as grimoire
+
+# deleted_grimoire = grimoire.delete_grimoire(
+#     "3141d368-6d3b-4656-87df-104b011354ff"
+# )
+
+# print("Deleted Grimoire:")
+# print(deleted_grimoire)
+
+# print("\nRemaining Grimoires:")
+# print(grimoire.get_grimoire())
+
+# from Services import grimoire_service as grimoire
+
+# renamed_grimoire = grimoire.rename_grimoire(
+#     "3141d368-6d3b-4656-87df-104b011354ff",
+#     "penis HAHAHAHAHA"
+# )
+
+# print(renamed_grimoire)
+
+# from Services import grimoire_service as grimoire
+
+# new_grimoire = grimoire.create_grimoire(
+#     "Blue Grimoire",
+#     "My collection of blue cards",
+#     "Design/Assets/Blue Grimoire.png"
+# )
+
+# print(new_grimoire)
+
+# from Services.scryfall_service import get_card_data
+# from Services.collection_service import add_to_collection, get_collection
+
+# card = get_card_data("Sol Ring")
+
+# if card is not None:
+#     add_to_collection(card, "nonfoil", 1)
+#     print(get_collection())
 
 # card_name = input("Enter the card name: ")
 

@@ -2,13 +2,97 @@
     {
         "name": "Sol Ring",
         "set_name": "Star Trek Commander",
-        "price_usd": "1.48",
+        "price_usd": "1.47",
         "legality_commander": "legal",
         "rarity": "uncommon",
         "set": "trc",
         "collector_number": "499",
         "id": "fc817e07-c1f3-469f-9cf7-0945dea7400f",
         "finish": "nonfoil",
-        "quantity": 7
+        "quantity": 5
+    },
+    {
+        "name": "Counterspell",
+        "set_name": "Duskmourn: House of Horror Commander",
+        "price_usd": "3.60",
+        "legality_commander": "legal",
+        "rarity": "uncommon",
+        "set": "dsc",
+        "collector_number": "114",
+        "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8",
+        "finish": "nonfoil",
+        "quantity": 4
+    },
+    {
+        "name": "Lightning Bolt",
+        "set_name": "Marvel Super Heroes Commander",
+        "price_usd": "0.82",
+        "legality_commander": "legal",
+        "rarity": "uncommon",
+        "set": "msc",
+        "collector_number": "806",
+        "id": "7673784e-db4b-43a1-8d55-1bb9fc1e284f",
+        "finish": "nonfoil",
+        "quantity": 6
+    },
+    {
+        "name": "Command Tower",
+        "set_name": "Star Trek Commander",
+        "price_usd": "0.34",
+        "legality_commander": "legal",
+        "rarity": "common",
+        "set": "trc",
+        "collector_number": "521",
+        "id": "a73297d2-580c-4174-a427-265f6916d09f",
+        "finish": "nonfoil",
+        "quantity": 3
+    },
+    {
+        "name": "Arcane Signet",
+        "set_name": "Star Trek Commander",
+        "price_usd": "0.62",
+        "legality_commander": "legal",
+        "rarity": "uncommon",
+        "set": "trc",
+        "collector_number": "485",
+        "id": "795df2ee-fbfc-4961-852c-e3ec50cc52da",
+        "finish": "nonfoil",
+        "quantity": 4
+    },
+    {
+        "name": "Rhystic Study",
+        "set_name": "Jumpstart 2022",
+        "price_usd": "70.29",
+        "legality_commander": "legal",
+        "rarity": "rare",
+        "set": "j22",
+        "collector_number": "114",
+        "id": "9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b",
+        "finish": "nonfoil",
+        "quantity": 2
+    },
+    {
+        "name": "Swords to Plowshares",
+        "set_name": "Reality Fracture Commander",
+        "price_usd": "1.35",
+        "legality_commander": "legal",
+        "rarity": "uncommon",
+        "set": "frc",
+        "collector_number": "37",
+        "id": "f7e12477-d59f-442b-a678-1be746d0b7be",
+        "finish": "nonfoil",
+        "quantity": 3
+    },
+    {
+        "name": "Dark Ritual",
+        "set_name": "Marvel Super Heroes Commander",
+        "price_usd": "11.65",
+        "legality_commander": "legal",
+        "rarity": "uncommon",
+        "set": "msc",
+        "collector_number": "793",
+        "id": "11e12a84-e7be-4afc-a230-c2e644743fa8",
+        "finish": "nonfoil",
+        "quantity": 4
     }
 ]

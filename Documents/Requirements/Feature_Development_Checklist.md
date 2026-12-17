@@ -22,7 +22,7 @@ Functions grouped by service (`lib/Services/`). Checked = implemented and verifi
 ## `grimoire_service.py`
 
 - [] `create_grimoire()` — New binder
-- [] `get_grimoires()` — Binders
+- [x] `get_grimoires()` — Binders
 - [] `rename_grimoire()` — Updated binder
 - [] `update_grimoire()` — Updated binder
 - [] `delete_grimoire()` — Delete binder without silently losing owned cards
