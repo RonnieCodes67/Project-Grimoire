@@ -1,5 +1,6 @@
 from . import collection_service
 from . import grimoire_service
+from . import scryfall_service
 
 def calculate_collection_value():
 
@@ -44,9 +45,50 @@ def calculate_grimoire_value(grimoire_id):
 
     raise ValueError(f"Grimoire with ID {grimoire_id} not found.")
 
-def get_card_price_change(card_name):
-    raise NotImplementedError
-    
 def calculate_price_difference(old_price, new_price):
-    raise NotImplementedError
-    
+
+    if old_price is None or new_price is None:
+        return None, None
+
+    old_price = float(old_price)
+    new_price = float(new_price)
+
+    price_diff = new_price - old_price
+
+    if old_price == 0:
+        return round(price_diff, 2), None
+
+    percentage = (price_diff / old_price) * 100
+
+    return round(price_diff, 2), round(percentage, 2)
+
+def get_card_price_change(card_id, finish):
+
+    collection = collection_service.get_collection()
+
+    for card in collection:
+
+        if card["id"] == card_id and card["finish"] == finish:
+
+            old_price = card["price_usd"]
+
+            new_price = scryfall_service.get_card_price(
+                card["set"],
+                card["collector_number"],
+                card["finish"]
+            )
+
+            if new_price is None:
+                return None, None
+
+            price_diff, percentage = calculate_price_difference(
+                old_price, new_price
+            )
+
+            if old_price != new_price:
+                card["price_usd"] = new_price
+                collection_service.save_collection(collection)
+
+            return price_diff, percentage
+
+    raise ValueError("Card not found in collection.")
