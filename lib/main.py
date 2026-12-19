@@ -7,6 +7,12 @@ from Services.scryfall_service import (
     get_card_price
     )
 
+# from Services import pricing_service
+
+# total = pricing_service.calculate_collection_value()
+
+# print(f"Total Collection Value: ${total:.2f}")
+
 # from Services import grimoire_service as grimoire
 
 # updated_grimoire = grimoire.update_grimoire(

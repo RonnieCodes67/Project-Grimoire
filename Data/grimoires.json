@@ -47,5 +47,104 @@
                 "quantity": 4
             }
         ]
+    },
+    {
+        "id": "599c7556-fc10-4eff-8f1b-bd8c71fe5e37",
+        "name": "Ron's Personal Collection",
+        "description": "My personal Magic: The Gathering collection.",
+        "cover_image": "Design/Assests/planeswalker grimoire.png",
+        "is_favorite": false,
+        "cards": [
+            {
+                "card_id": "cd212de7-25f6-4b3b-a35b-df7d87fe205b",
+                "finish": "nonfoil",
+                "quantity": 1
+            },
+            {
+                "card_id": "22cd80dd-1c57-423c-81e2-9a956901565f",
+                "finish": "nonfoil",
+                "quantity": 1
+            },
+            {
+                "card_id": "ac4fc06d-50b8-455f-8d14-85c0c791c422",
+                "finish": "nonfoil",
+                "quantity": 1
+            },
+            {
+                "card_id": "53015f09-fcb8-448e-baf3-36524f4217a7",
+                "finish": "foil",
+                "quantity": 1
+            },
+            {
+                "card_id": "ff7e30c8-b3fc-430f-ac63-d376d9e47a8d",
+                "finish": "nonfoil",
+                "quantity": 1
+            },
+            {
+                "card_id": "1982f910-a9bd-4e94-a187-84381b22aacc",
+                "finish": "nonfoil",
+                "quantity": 1
+            },
+            {
+                "card_id": "fc60d34a-eb40-4c26-8c9c-edc26f066e03",
+                "finish": "nonfoil",
+                "quantity": 1
+            },
+            {
+                "card_id": "acbe8763-1373-49f8-b4a6-dd5984b1d25f",
+                "finish": "nonfoil",
+                "quantity": 1
+            },
+            {
+                "card_id": "73a065e3-b530-4e62-ab3c-4f6f908184ec",
+                "finish": "nonfoil",
+                "quantity": 1
+            },
+            {
+                "card_id": "87f1e69a-6d74-4982-afda-82613637799a",
+                "finish": "nonfoil",
+                "quantity": 1
+            },
+            {
+                "card_id": "2135ac5a-187b-4dc9-8f82-34e8d1603416",
+                "finish": "nonfoil",
+                "quantity": 1
+            },
+            {
+                "card_id": "aa1e5db0-4cd8-4d42-bde1-3e3d0041339f",
+                "finish": "nonfoil",
+                "quantity": 1
+            },
+            {
+                "card_id": "011a086d-f832-4e07-939b-cb453425dda8",
+                "finish": "foil",
+                "quantity": 1
+            },
+            {
+                "card_id": "2bd93079-b10e-4be3-9545-17fa3bc3bfd2",
+                "finish": "nonfoil",
+                "quantity": 1
+            },
+            {
+                "card_id": "fb97e2a1-0e86-4c12-8d31-6ff7b825ca10",
+                "finish": "nonfoil",
+                "quantity": 1
+            },
+            {
+                "card_id": "3a14d6c5-cfd1-4860-834a-5a0dc9df0320",
+                "finish": "nonfoil",
+                "quantity": 1
+            },
+            {
+                "card_id": "cbe639bb-5797-4bec-b55b-aed296337e92",
+                "finish": "nonfoil",
+                "quantity": 1
+            },
+            {
+                "card_id": "8bcdda05-4d27-4da7-9fdb-064195aca568",
+                "finish": "nonfoil",
+                "quantity": 1
+            }
+        ]
     }
 ]

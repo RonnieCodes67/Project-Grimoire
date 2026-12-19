@@ -21,13 +21,13 @@ Functions grouped by service (`lib/Services/`). Checked = implemented and verifi
 
 ## `grimoire_service.py`
 
-- [] `create_grimoire()` — New binder
+- [x] `create_grimoire()` — New binder
 - [x] `get_grimoires()` — Binders
-- [] `rename_grimoire()` — Updated binder
-- [] `update_grimoire()` — Updated binder
-- [] `delete_grimoire()` — Delete binder without silently losing owned cards
-- [] `add_to_favorites()` — Favorite binder
-- [] `remove_from_favorites()` — Unfavorite binder
+- [x] `rename_grimoire()` — Updated binder
+- [x] `update_grimoire()` — Updated binder
+- [x] `delete_grimoire()` — Delete binder without silently losing owned cards
+- [x] `add_to_favorites()` — Favorite binder
+- [x] `remove_from_favorites()` — Unfavorite binder
 
 ## `pricing_service.py`
 
