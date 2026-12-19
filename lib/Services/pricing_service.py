@@ -23,24 +23,22 @@ def calculate_grimoire_value(grimoire_id):
     collection = collection_service.get_collection()
     total_val = 0
 
+    price_lookup = {
+        (card["id"], card["finish"]): card["price_usd"]
+        for card in collection
+    }
+
     for binder in grimoire:
 
         if binder["id"] == grimoire_id:
 
             for card in binder["cards"]:
 
-                for owned_card in collection:
-                    if (
-                        card["card_id"] == owned_card["id"]
-                        and card["finish"] == owned_card["finish"]
-                    ):
-                        quantity = card["quantity"]
-                        price = owned_card["price_usd"]
+                key = (card["card_id"], card["finish"])
+                price = price_lookup.get(key)
 
-                        if price is not None:
-                            total_val += quantity * float(price)
-
-                        break
+                if price is not None:
+                    total_val += card["quantity"] * float(price)
 
             return round(total_val, 2)
 
