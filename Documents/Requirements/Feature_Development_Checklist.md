@@ -31,17 +31,17 @@ Functions grouped by service (`lib/Services/`). Checked = implemented and verifi
 
 ## `pricing_service.py`
 
-- [] `calculate_collection_value()` — Known total and missing-price count (stub)
-- [] `calculate_binder_value()` — Known total and missing-price count
-- [] `get_card_price_change()` — Historical price change (stub)
-- [] `calculate_price_change()` — Dollar and percentage change when calculable
+- [x] `calculate_collection_value()` — Known total and missing-price count (stub)
+- [x] `calculate_binder_value()` — Known total and missing-price count
+- [x] `get_card_price_change()` — Historical price change (stub)
+- [x] `calculate_price_change()` — Dollar and percentage change when calculable
 
 ## `wishlist_service.py`
 
-- [] `add_to_wishlist()` — Saved wishlist entry (stub)
-- [] `remove_from_wishlist()` — Removed entry (stub)
-- [] `get_wishlist()` — Wishlist entries
-- [] `update_wishlist_entry()` — Updated entry
+- [x] `add_to_wishlist()` — Saved wishlist entry (stub)
+- [x] `remove_from_wishlist()` — Removed entry (stub)
+- [x] `get_wishlist()` — Wishlist entries
+- [x] `update_wishlist_entry()` — Updated entry
 
 ## `deck_service.py`
 
