@@ -45,15 +45,15 @@ Functions grouped by service (`lib/Services/`). Checked = implemented and verifi
 
 ## `deck_service.py`
 
-- [] `add_card_to_deck()` — Updated deck (stub)
-- [] `remove_card_from_deck()` — Updated deck (stub)
-- [] `validate_deck()` — Validation results (stub)
+- [x] `get_decks()` — Deck list
+- [x] `get_deck()` — Deck contents
 - [] `create_deck()` — New deck
-- [] `get_decks()` — Deck list
-- [] `get_deck()` — Deck contents
 - [] `rename_deck()` — Updated deck
 - [] `delete_deck()` — Removed deck
+- [] `add_card_to_deck()` — Updated deck
+- [] `remove_card_from_deck()` — Updated deck
 - [] `update_deck_card_quantity()` — Updated deck
+- [] `validate_deck()` — Format-specific validation results
 - [] `calculate_mana_curve()` — Mana curve
 - [] `import_deck()` — Parsed deck or errors
 

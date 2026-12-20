@@ -9,9 +9,9 @@ def get_wishlist():
             return []
     
     with open(WISHLIST_FILE, "r", encoding="utf-8") as file:
-        collection = json.load(file)
+        wishlist = json.load(file)
     
-    return collection
+    return wishlist
 
 def save_wishlist(wishlist):
 
